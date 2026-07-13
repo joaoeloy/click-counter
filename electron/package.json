@@ -1,0 +1,35 @@
+{
+  "name": "click-counter-electron",
+  "version": "1.0.0",
+  "description": "Click Counter — Electron desktop version",
+  "main": "main.js",
+  "scripts": {
+    "start": "electron .",
+    "dist": "electron-builder",
+    "dist:win": "electron-builder --win portable",
+    "dist:mac": "electron-builder --mac"
+  },
+  "author": "João Eloy <joaoeloy.web@gmail.com>",
+  "license": "MIT",
+  "build": {
+    "appId": "com.highlands.clickcounter",
+    "productName": "Click Counter",
+    "files": [
+      "main.js",
+      "index.html"
+    ],
+    "win": {
+      "target": "portable"
+    },
+    "portable": {
+      "artifactName": "ClickCounter-portable-${version}.exe"
+    },
+    "mac": {
+      "target": "dmg"
+    }
+  },
+  "devDependencies": {
+    "electron": "^43.1.0",
+    "electron-builder": "^26.15.3"
+  }
+}

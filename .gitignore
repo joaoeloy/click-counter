@@ -1,0 +1,6 @@
+# macOS
+.DS_Store
+
+# Node / Electron build output
+node_modules/
+dist/
